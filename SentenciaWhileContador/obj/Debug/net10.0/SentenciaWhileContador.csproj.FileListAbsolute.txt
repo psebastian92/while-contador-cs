@@ -1,0 +1,15 @@
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\bin\Debug\net10.0\SentenciaWhileContador.exe
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\bin\Debug\net10.0\SentenciaWhileContador.deps.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\bin\Debug\net10.0\SentenciaWhileContador.runtimeconfig.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\bin\Debug\net10.0\SentenciaWhileContador.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\bin\Debug\net10.0\SentenciaWhileContador.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.AssemblyInfoInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.AssemblyInfo.cs
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.csproj.CoreCompileInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.sourcelink.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\refint\SentenciaWhileContador.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\SentenciaWhileContador.genruntimeconfig.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhileContador\obj\Debug\net10.0\ref\SentenciaWhileContador.dll

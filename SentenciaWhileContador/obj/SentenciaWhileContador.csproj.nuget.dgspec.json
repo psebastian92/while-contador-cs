@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj": {}
+    "C:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj": {
+    "C:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj",
+        "projectUniqueName": "C:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj",
         "projectName": "SentenciaWhileContador",
-        "projectPath": "c:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj",
+        "projectPath": "C:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\SentenciaWhileContador.csproj",
         "packagesPath": "C:\\Users\\Soporte\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\obj\\",
+        "outputPath": "C:\\Users\\Soporte\\Documents\\ProgramasCS\\SentenciaWhileContador\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Soporte\\AppData\\Roaming\\NuGet\\NuGet.Config"

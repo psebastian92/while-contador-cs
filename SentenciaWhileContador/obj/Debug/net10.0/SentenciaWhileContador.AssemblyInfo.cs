@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SentenciaWhileContador")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92f9332783886f8a422aca924f4f7f03c957c900")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d380550c41e0b75a6fc6752051aff066e010e105")]
 [assembly: System.Reflection.AssemblyProductAttribute("SentenciaWhileContador")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SentenciaWhileContador")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
