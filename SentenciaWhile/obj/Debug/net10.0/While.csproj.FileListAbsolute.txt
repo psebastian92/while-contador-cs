@@ -1,0 +1,14 @@
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\bin\Debug\net10.0\While.exe
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\bin\Debug\net10.0\While.deps.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\bin\Debug\net10.0\While.runtimeconfig.json
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\bin\Debug\net10.0\While.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\bin\Debug\net10.0\While.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.AssemblyInfoInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.AssemblyInfo.cs
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.csproj.CoreCompileInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\refint\While.dll
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.pdb
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\While.genruntimeconfig.cache
+C:\Users\Soporte\Documents\ProgramasCS\SentenciaWhile\obj\Debug\net10.0\ref\While.dll
